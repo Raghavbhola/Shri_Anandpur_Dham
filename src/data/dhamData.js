@@ -1,0 +1,198 @@
+export const contentData = {
+  en: {
+    brand: 'Shri Anandpur Dham',
+    motto: 'Bhakti  •  Seva  •  Prem',
+    jaykaraMain: 'Bolo Jai Kara Bol',
+    jaykaraSub: 'mere Shri Guru Maharaj ji ki Jai',
+    heroTitle: 'Shri Anandpur Dham',
+    heroDesc: 'A divine abode of love, peace and devotion.',
+    ctaPrimary: 'Campus Darshan',
+    ctaSecondary: 'Seva & Trust',
+    ctaTertiary: 'Kaise Pahunchein',
+    scrollHint: 'Scroll up to enter through the Sacred Gate',
+    nav: [
+      { id: 'home', label: 'Home' },
+      { id: 'dham', label: 'Dham' },
+      { id: 'seva', label: 'Seva & Trust' },
+      { id: 'gallery', label: 'Gallery' },
+      { id: 'darshan', label: 'Darshan' },
+      { id: 'contact', label: 'Contact' },
+    ],
+    // Active sequence: 4 Mandirs after entering the Gate
+    stops: [
+      {
+        step: '01',
+        id: 'mandir-1',
+        tag: 'After Gate • Mandir 01',
+        title: 'Shri Guru Ji Maharaj Mandir',
+        subtitle: 'Directly Ahead Upon Entering Through the Gate',
+        description:
+          'Welcoming devotees right after entering through the gate with serene marble architecture and devotion.',
+        image: '/images/shri-mandir.jpg',
+        highlight: 'Click to Enter • 360° Darshan Ready',
+        has360: true,
+      },
+      {
+        step: '02',
+        id: 'mandir-2',
+        tag: 'After Gate • Mandir 02',
+        title: 'Shri Anand Shanti Bhavan',
+        subtitle: 'Sacred Peace & Spiritual Gathering Space',
+        description:
+          'A calm sanctuary inside the Dham dedicated to stillness, prayer, and spiritual harmony.',
+        image: '/images/campus-hall.jpg',
+        highlight: 'Click to Enter • 360° Darshan Ready',
+        has360: true,
+      },
+      {
+        step: '03',
+        id: 'mandir-3',
+        tag: 'After Gate • Mandir 03',
+        title: 'Shri Anand Shanti Dham',
+        subtitle: 'Heart of Devotion & Ashram Serenity',
+        description:
+          'Radiating peace and devotion across the campus premises.',
+        image: '/images/gate-wide.jpg',
+        highlight: 'Click to Enter • 360° Darshan Ready',
+        has360: true,
+      },
+      {
+        step: '04',
+        id: 'mandir-4',
+        tag: 'After Gate • Mandir 04',
+        title: 'Shri Anand Shanti Kunj',
+        subtitle: 'Tranquil Sanctum & Sacred Surroundings',
+        description:
+          'Surrounded by peaceful grounds, completing the four post-gate mandir stops.',
+        image: '/images/shri-mandir.jpg',
+        highlight: 'Click to Enter • 360° Darshan Ready',
+        has360: true,
+      },
+    ],
+    // Staged for last phase (~1 km before Gate)
+    preGateMandir: {
+      step: '00',
+      id: 'pre-gate-mandir',
+      distance: '~1 km Before Main Gate',
+      title: 'Shri Paramhans Advait Mat',
+      image: '/images/gate-wide.jpg',
+    },
+    sevaCards: [
+      {
+        title: 'Gau Seva & Agriculture',
+        desc: 'Dedicated care for indigenous cows alongside sustainable farming across the ashram estate.',
+      },
+      {
+        title: 'Charitable Healthcare',
+        desc: 'Accessible medical facilities and charitable hospitals serving rural communities around Isagarh.',
+      },
+      {
+        title: 'Education & Sanskar',
+        desc: 'Schools fostering modern academic excellence rooted in humility, moral values, and service.',
+      },
+    ],
+    darshanInfo: {
+      location: 'Shri Anandpur Dham, Tehsil Isagarh, District Ashoknagar, Madhya Pradesh',
+      rail: 'Nearest Railway Station: Ashoknagar (approx. 35 km) & Guna Junction',
+      road: 'Well-connected by road from Ashoknagar, Guna, Shivpuri, and Bhopal.',
+      note: 'Visitors are requested to maintain silence, cleanliness, and ashram decorum inside the premises.',
+    },
+  },
+  hi: {
+    brand: 'श्री आनन्दपुर धाम',
+    motto: 'भक्ति  •  सेवा  •  प्रेम',
+    jaykaraMain: 'बोलो जयकारा बोल',
+    jaykaraSub: 'मेरे श्री गुरु महाराज जी की जय',
+    heroTitle: 'श्री आनन्दपुर धाम',
+    heroDesc: 'प्रेम, शांति और भक्ति का पावन आध्यात्मिक धाम।',
+    ctaPrimary: 'कैंपस दर्शन',
+    ctaSecondary: 'सेवा और ट्रस्ट',
+    ctaTertiary: 'कैसे पहुँचें',
+    scrollHint: 'पावन द्वार से भीतर जाने के लिए स्क्रॉल करें',
+    nav: [
+      { id: 'home', label: 'होम' },
+      { id: 'dham', label: 'धाम' },
+      { id: 'seva', label: 'सेवा और ट्रस्ट' },
+      { id: 'gallery', label: 'गैलरी' },
+      { id: 'darshan', label: 'दर्शन' },
+      { id: 'contact', label: 'संपर्क' },
+    ],
+    stops: [
+      {
+        step: '01',
+        id: 'mandir-1',
+        tag: 'द्वार के बाद • मंदिर 01',
+        title: 'श्री गुरु जी महाराज मंदिर',
+        subtitle: 'द्वार से भीतर प्रवेश करते ही सामने स्थित मंदिर',
+        description:
+          'द्वार से अंदर प्रवेश करते ही सामने दर्शन देने वाला पावन मंदिर।',
+        image: '/images/shri-mandir.jpg',
+        highlight: 'प्रवेश के लिए क्लिक करें • 360° व्यू तैयार',
+        has360: true,
+      },
+      {
+        step: '02',
+        id: 'mandir-2',
+        tag: 'द्वार के बाद • मंदिर 02',
+        title: 'श्री आनन्द शांति भवन',
+        subtitle: 'पावन शांति एवं आध्यात्मिक स्थल',
+        description:
+          'धाम परिसर के भीतर शांति, सुमिरन और भक्ति का पावन केंद्र।',
+        image: '/images/campus-hall.jpg',
+        highlight: 'प्रवेश के लिए क्लिक करें • 360° व्यू तैयार',
+        has360: true,
+      },
+      {
+        step: '03',
+        id: 'mandir-3',
+        tag: 'द्वार के बाद • मंदिर 03',
+        title: 'श्री आनन्द शांति धाम',
+        subtitle: 'भक्ति और शांति का पावन धाम',
+        description:
+          'परिसर में आध्यात्मिक शांति और सेवा की भावना को संजोए पावन स्थल।',
+        image: '/images/gate-wide.jpg',
+        highlight: 'प्रवेश के लिए क्लिक करें • 360° व्यू तैयार',
+        has360: true,
+      },
+      {
+        step: '04',
+        id: 'mandir-4',
+        tag: 'द्वार के बाद • मंदिर 04',
+        title: 'श्री आनन्द शांति कुंज',
+        subtitle: 'शांत प्रांगण एवं पावन सान्निध्य',
+        description:
+          'शांत वातावरण के बीच स्थित चौथा पावन मंदिर।',
+        image: '/images/shri-mandir.jpg',
+        highlight: 'प्रवेश के लिए क्लिक करें • 360° व्यू तैयार',
+        has360: true,
+      },
+    ],
+    preGateMandir: {
+      step: '00',
+      id: 'pre-gate-mandir',
+      distance: 'मुख्य द्वार से ~1 किमी पहले',
+      title: 'श्री परमहंस अद्वैत मत',
+      image: '/images/gate-wide.jpg',
+    },
+    sevaCards: [
+      {
+        title: 'गौ सेवा एवं कृषि',
+        desc: 'आश्रम परिसर में गौवंश की सेवा एवं उन्नत कृषि कार्य।',
+      },
+      {
+        title: 'धर्मार्थ चिकित्सा सेवा',
+        desc: 'ईसागढ़ और आसपास के क्षेत्र के लिए निःशुल्क व सुलभ स्वास्थ्य सेवाएं।',
+      },
+      {
+        title: 'शिक्षा एवं संस्कार',
+        desc: 'आधुनिक शिक्षा के साथ नैतिक मूल्यों और सेवा संस्कारों को समर्पित विद्यालय।',
+      },
+    ],
+    darshanInfo: {
+      location: 'श्री आनन्दपुर धाम, तहसील ईसागढ़, जिला अशोकनगर, मध्य प्रदेश',
+      rail: 'निकटतम रेलवे स्टेशन: अशोकनगर (लगभग 35 किमी) एवं गुना जंक्शन',
+      road: 'अशोकनगर, गुना, शिवपुरी और भोपाल से सड़क मार्ग द्वारा सुगम जुड़ाव।',
+      note: 'सभी श्रद्धालुओं से परिसर में शांति, स्वच्छता और आश्रम मर्यादा बनाए रखने का अनुरोध है।',
+    },
+  },
+};

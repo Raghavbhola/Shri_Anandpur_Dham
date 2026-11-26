@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* .font-sacred {
+  font-family: 'Cinzel', serif;
+} */
+.font-sacred { font-family: 'Playfair Display', serif; }
+.font-invocation { font-family: 'Playfair Display', serif; font-style: italic; }
+.gold-glow {
+  color: #fff7e0;
+  text-shadow: 0 0 18px rgba(255,200,80,.75), 0 4px 24px rgba(10,40,100,.5);
+}
+
+/* .font-invocation {
+  font-family: 'Cormorant Garamond', serif;
+} */
+
+/* Custom Frosted Glass Utilities */
+.glass-pill {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 12px 40px rgba(8, 22, 48, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* .glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.09) 100%
+  );
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow: 0 24px 60px rgba(6, 18, 38, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+} */
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(255,255,255,.28) 0%, rgba(255,255,255,.08) 100%);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid rgba(255,255,255,.45);
+  box-shadow: 0 20px 50px rgba(6,18,38,.3), inset 0 1px 1px rgba(255,255,255,.6);
+}
+
+
+.glass-dark-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(15, 23, 42, 0.62) 0%,
+    rgba(15, 23, 42, 0.42) 100%
+  );
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #f8d47c 0%, #e5a93b 55%, #cf8d24 100%);
+  box-shadow: 0 10px 25px rgba(229, 169, 59, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.7);
+}
